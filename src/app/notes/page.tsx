@@ -1,11 +1,10 @@
-
 "use client";
 
 import { MainLayout } from "@/components/layout/main-layout";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Search, Plus, FileText, Camera, MoreVertical, BookOpen } from "lucide-react";
+import { Search, Plus, FileText, Camera, MoreVertical, BookOpen, Layers } from "lucide-react";
 import { useState } from "react";
 import Link from "next/link";
 import { 
