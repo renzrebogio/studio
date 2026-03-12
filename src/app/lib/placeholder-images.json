@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-study",
+      "description": "Student studying with a digital companion",
+      "imageUrl": "https://picsum.photos/seed/study1/800/600",
+      "imageHint": "student studying"
+    },
+    {
+      "id": "notes-icon",
+      "description": "Abstract notes illustration",
+      "imageUrl": "https://picsum.photos/seed/notes/200/200",
+      "imageHint": "notebook notes"
+    }
+  ]
+}
